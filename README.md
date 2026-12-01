@@ -32,3 +32,8 @@ As imagens locais em `sistema/public/images` são fotos gratuitas do Pexels: gat
 ## Demonstração
 
 O SQL insere três linhas nas quatro tabelas, com identificadores fixos para ser reproduzível. São dados demonstrativos. As linhas de `usuarios` são amostras sem usuário de Auth associado; os usuários reais são criados pelo fluxo de Authentication. O script também adiciona as colunas de autenticação e criptografia que faltarem em projetos com as tabelas-base já criadas.
+
+
+
+Usuário: julia.s.oliveira30@aluno.senai.br 
+Senha: vita0112
